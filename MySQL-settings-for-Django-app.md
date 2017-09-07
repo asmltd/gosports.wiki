@@ -1,4 +1,4 @@
-Run the following commands to create Database and User 
+### Run the following commands to create Database and User 
 
 Login to MySQL terminal as root : 
 
@@ -31,3 +31,26 @@ Login as new user and view database :
 `MySQL [gosports]> show tables;`
 
 `MySQL [gosports]> exit`
+
+
+### Add this on settings page
+
+`DATABASES = {`
+
+    `'default': {`
+
+        `'ENGINE': 'django.db.backends.mysql',`
+
+        `'NAME': 'gosports',`
+
+        `'USER': 'gosports',`
+
+        `'PASSWORD': 'g05ports',`
+
+        `'HOST': '',  # Or an IP Address that your DB is hosted on ( default localhost )`
+
+        `'PORT': '',  `
+
+    `}`
+
+`}`
